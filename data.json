@@ -39,6 +39,25 @@
   ],
   "items": [
     {
+      "id": 1796291989423,
+      "name": "GENERALS ZERO HOUR",
+      "cat": "cat_1790708677908",
+      "type": "لعبة",
+      "platform": "Android",
+      "version": "v1",
+      "rating": 5,
+      "img": "https://raw.githubusercontent.com/uw1r/NEXORA/main/images/img_1796291986595_pq0hmc.jpg",
+      "telegram": "https://modsfire.com/92AnZAx5x1v386g",
+      "desc": "لا يوجد وصف.",
+      "links": [
+        {
+          "icon": "🆓",
+          "label": "Telegram",
+          "url": "https://t.me/O_J08/324"
+        }
+      ]
+    },
+    {
       "id": 1794810063194,
       "name": "Oceanhorn 2",
       "cat": "cat_1790708677908",
@@ -979,5 +998,23 @@
     "ownerName": "7MODY",
     "telegram": "o_j07",
     "email": ""
-  }
+  },
+  "musicCategories": [
+    {
+      "id": "calm",
+      "name": "موسيقى هادئة",
+      "icon": "🎹"
+    },
+    {
+      "id": "quran",
+      "name": "قرآن كريم",
+      "icon": "📖"
+    },
+    {
+      "id": "foreign",
+      "name": "موسيقى أجنبية",
+      "icon": "🎧"
+    }
+  ],
+  "music": []
 }
