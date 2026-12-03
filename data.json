@@ -1035,5 +1035,12 @@
       "icon": "🎧"
     }
   ],
-  "music": []
+  "music": [
+    {
+      "id": 1796295328319,
+      "title": "حبك يداويني",
+      "cat": "calm",
+      "url": "https://raw.githubusercontent.com/uw1r/NEXORA/main/audio/aud_1796295323915_025kb.mp3"
+    }
+  ]
 }
