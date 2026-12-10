@@ -39,6 +39,25 @@
   ],
   "items": [
     {
+      "id": 1796925590079,
+      "name": "PES Infinity 2027",
+      "cat": "cat_1790562502567",
+      "type": "لعبة",
+      "platform": "Android",
+      "version": "v1",
+      "rating": 5,
+      "img": "https://raw.githubusercontent.com/uw1r/NEXORA/main/images/img_1796925587400_w0r1ir.jpg",
+      "telegram": "https://www.mediafire.com/file/sgftnys4brtpxo8/INFINITTY%20PES_2027.rar/file?action=check",
+      "desc": "لا يوجد وصف.",
+      "links": [
+        {
+          "icon": "🆓",
+          "label": "Telegram",
+          "url": "https://t.me/O_J08/332"
+        }
+      ]
+    },
+    {
       "id": 1796292065412,
       "name": "TMNT Mutant Melee",
       "cat": "cat_1790562502567",
