@@ -39,6 +39,25 @@
   ],
   "items": [
     {
+      "id": 1798137524676,
+      "name": "Resident Evil Outbreak",
+      "cat": "cat_1790562502567",
+      "type": "لعبة",
+      "platform": "PS2",
+      "version": "v1",
+      "rating": 5,
+      "img": "https://raw.githubusercontent.com/uw1r/NEXORA/main/images/img_1798137522325_4r3zb6.jpg",
+      "telegram": "https://drive.google.com/file/d/1U1dLDigeeSt2Jz2OdXdjhsnJ-0HM7juM/view",
+      "desc": "لا يوجد وصف.",
+      "links": [
+        {
+          "icon": "🆓",
+          "label": "Telegram",
+          "url": "https://t.me/O_J08/336"
+        }
+      ]
+    },
+    {
       "id": 1798137394224,
       "name": "Pirates of The Caribbean At World End",
       "cat": "cat_1790562502567",
