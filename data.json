@@ -39,6 +39,25 @@
   ],
   "items": [
     {
+      "id": 1798134287302,
+      "name": "Prince of Persia: warrior Within",
+      "cat": "cat_1790562502567",
+      "type": "لعبة",
+      "platform": "PS2",
+      "version": "v1",
+      "rating": 5,
+      "img": "https://raw.githubusercontent.com/uw1r/NEXORA/main/images/img_1798134285064_462ya9.jpg",
+      "telegram": "https://www.mediafire.com/file/v9d3bo106gdo7yz/PRINCE+OF+PERSIA-WW-Arabic.iso/file?action=check",
+      "desc": "لا يوجد وصف.",
+      "links": [
+        {
+          "icon": "🆓",
+          "label": "Telegram",
+          "url": "https://t.me/O_J08/334"
+        }
+      ]
+    },
+    {
       "id": 1796925590079,
       "name": "PES Infinity 2027",
       "cat": "cat_1790562502567",
