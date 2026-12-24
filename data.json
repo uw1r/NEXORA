@@ -39,6 +39,25 @@
   ],
   "items": [
     {
+      "id": 1798137394224,
+      "name": "Pirates of The Caribbean At World End",
+      "cat": "cat_1790562502567",
+      "type": "لعبة",
+      "platform": "PS2",
+      "version": "v1",
+      "rating": 5,
+      "img": "https://raw.githubusercontent.com/uw1r/NEXORA/main/images/img_1798137391390_ds1vrq.jpg",
+      "telegram": "https://drive.google.com/file/d/1lShhBTrAxyZL3B7lxgwFfNPRbT_GAmVb/view",
+      "desc": "لا يوجد وصف.",
+      "links": [
+        {
+          "icon": "🆓",
+          "label": "Telegram",
+          "url": "https://t.me/O_J08/335"
+        }
+      ]
+    },
+    {
       "id": 1798134287302,
       "name": "Prince of Persia: warrior Within",
       "cat": "cat_1790562502567",
