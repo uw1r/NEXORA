@@ -39,6 +39,25 @@
   ],
   "items": [
     {
+      "id": 1798137668855,
+      "name": "god of war II",
+      "cat": "cat_1790562502567",
+      "type": "محاكي",
+      "platform": "PS2",
+      "version": "v1",
+      "rating": 5,
+      "img": "https://raw.githubusercontent.com/uw1r/NEXORA/main/images/img_1798137666025_4sjj0v.jpg",
+      "telegram": "https://vikingfile.com/f/dEBr7Q5qaJ",
+      "desc": "لا يوجد وصف.",
+      "links": [
+        {
+          "icon": "💬",
+          "label": "Telegram",
+          "url": "https://t.me/O_J08/337"
+        }
+      ]
+    },
+    {
       "id": 1798137524676,
       "name": "Resident Evil Outbreak",
       "cat": "cat_1790562502567",
