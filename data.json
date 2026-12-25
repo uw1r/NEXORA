@@ -39,6 +39,25 @@
   ],
   "items": [
     {
+      "id": 1798195457268,
+      "name": "PES2013",
+      "cat": "cat_1790708677908",
+      "type": "لعبة",
+      "platform": "Android",
+      "version": "v1",
+      "rating": 5,
+      "img": "https://raw.githubusercontent.com/uw1r/NEXORA/main/images/img_1798195454900_i5gotl.jpg",
+      "telegram": "https://dl.apkvision.org/pro-evolution-soccer-2013/PES-2013-Moderno-v0.3.3-fg-szr-full-apkvision.apk",
+      "desc": "ادخل ع رابط تلغرام مهم وضروري جدا لطريقه تشغيل لعبه",
+      "links": [
+        {
+          "icon": "🆓",
+          "label": "Telegram",
+          "url": "https://t.me/O_J08/338"
+        }
+      ]
+    },
+    {
       "id": 1798137668855,
       "name": "god of war II",
       "cat": "cat_1790562502567",
