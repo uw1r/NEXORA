@@ -39,6 +39,25 @@
   ],
   "items": [
     {
+      "id": 1798195937331,
+      "name": "GTA V PORT 22gb",
+      "cat": "cat_1790708677908",
+      "type": "لعبة",
+      "platform": "Android",
+      "version": "Latest",
+      "rating": 5,
+      "img": "https://raw.githubusercontent.com/uw1r/NEXORA/main/images/img_1798195934818_sybwv1.jpg",
+      "telegram": "https://www.mediafire.com/file/xi1w54ms9ln0d7b/prottt.apk/file",
+      "desc": "يرجى دخول الى تلغرام لتثبيت ملفات متبقيه و طريقه تشغيل",
+      "links": [
+        {
+          "icon": "🆓",
+          "label": "Telegram",
+          "url": "https://t.me/O_J08/339"
+        }
+      ]
+    },
+    {
       "id": 1798195457268,
       "name": "PES2013",
       "cat": "cat_1790708677908",
